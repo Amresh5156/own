@@ -142,3 +142,11 @@
     @apply bg-background text-foreground;
   }
 }
+
+.panel1 {
+  @apply bg-rose-500;
+}
+.panel2 {
+  @apply bg-emerald-500;
+}
+

@@ -2,9 +2,9 @@ import React from 'react'
 
 const Project = (props) => {
   return (
-    <div className="group bg-white h-screen rounded-4xl relative w-full mb-18 border-solid-white">
-      <div className="hidden group bg-white h-screen rounded-4xl relative w-full mb-18 border-solid-white"></div>
-      <div className="hidden group bg-white h-screen rounded-4xl relative w-full mb-18 border-solid-white"></div>
+    <div className="project1 group bg-black h-screen rounded-4xl relative w-full mb-18 border-solid-white">
+      <div className="project2 hidden group bg-white h-screen rounded-4xl relative w-full mb-18 border-solid-white"></div>
+      <div className="project3 hidden group bg-white h-screen rounded-4xl relative w-full mb-18 border-solid-white"></div>
       
         {/* <div className="p-6 h-[45vh] flex flex-col items-center justify-center text-center">
           <h3 className="text-xl text-white font-semibold mb-2">{props.heading}</h3>
