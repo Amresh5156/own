@@ -144,9 +144,11 @@
 }
 
 .panel1 {
-  @apply bg-rose-500;
+  @apply bg-red-500;
 }
 .panel2 {
-  @apply bg-emerald-500;
+  @apply bg-green-500;
 }
-
+.panel3 {
+  @apply bg-blue-500;
+}
