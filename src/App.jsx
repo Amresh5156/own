@@ -56,13 +56,11 @@ const App = () => {
               <h1 className="text-transparent bg-clip-text font-font2 w-full bg-gradient-to-b from-[#070707] to-[#d7d7de]/70"> Feature <span className='gradient-to-b from-[#f5f5f5] to-[#e1e1e1]/0'>Projects</span> </h1>
           </h2>
           <Project/>
-          
-          <div className="project2 sticky bg-blue-400 h-screen -mt-127 rounded-4xl relative w-full  border-solid-white mb-10 "></div>
         </div>
       </section>
 
 
-        <div className="flex justify-center w-full ">
+        <div className="flex justify-center w-full -mt-49">
           <CurvedLoop
             marqueeText="Smooth Curved Animation"
             className={'bg-black'}
