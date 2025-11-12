@@ -8,85 +8,38 @@ const Project = (props) => {
 
   useGSAP(() => {
     
-    // 1️⃣ First panel sticks at top
-    gsap.to(".project1", {
-      scrollTrigger: {
-        trigger: ".project1",
-        start: "top 5%",
-        end: "bottom top",
-        pin: true,
-        pinSpacing: false,
-        scrub: false,
-        markers: false,
-      },
-    });
-
-    // 2️⃣ Both panels animate together smoothly when project2 reaches top
-    gsap.to([".project1", ".project2"], {
-      y: 640,
-      rotate: 20,
-      scale: 0.6,
-      opacity: 0,
-      duration: 0.6,
-      ease: "power4.inOut",
-      stagger: 0.1, // 👈 tiny offset between both
-      scrollTrigger: {
-        trigger: ".project2",
-        
-        start: "top top+=350",
-        markers: true,
-        end: "+=110%",
-        scrub: 1.5,
-      },
-    });
-
+        gsap.to(".project1", {
+          y:320,
+          rotate:10,
+          scale: 0.6,
+          duration: 1,
+          opacity:0,
+          scrollTrigger: {
+            trigger: ".project1",
+            start: "top 2%",
+            markers: true,
+            scrub: 1,
+            end: "+=430",
+            ease: "power2.out",
+          }
+        })
     
-
-
-    
-
-    // gsap.to(".project3", {
-    //   y: 180,
-    //   rotate:10,
-    //   scale: 0.6,
-    //   duration: 0.7,
-    //   opacity:0,
-    //   scrollTrigger: {
-    //     trigger: ".project3",
-    //     start: "top 6%",
-    //     markers: true,
-    //     scrub: 2,
-    //     end: "+=30%",
-    //     ease: "power1.out"
-    //   }
-    // })
-
-  //   gsap.from(
-  //     ".project1", 
-  //     {
-  //       scale: 1, 
-  //       opacity: 1 ,
-  //       scrollTrigger: {
-  //         trigger: "#project-page",
-  //         scroller: "body",
-  //         start: "top 10%",
-  //         end: "top 70%",
-  //         markers: true,
-  //         scrub: 2
-  //       },
-  //       onComplete: () => {
-  //         // After rotation, animate scale and opacity decrease
-  //         gsap.to(".project1", {
-  //           rotation:30,
-  //           scale: 0.6,
-  //           opacity: 0.1,
-  //           duration: 2,
-  //           ease: "power2.out",
-  //         });
-  //       }
-  //     }
-  //   );
-  }, []);
+        gsap.to(".project2", {
+          y: 820,
+          rotate:10,
+          scale: 0.6,
+          duration: 0.4,
+          opacity:0,
+          scrollTrigger: {
+            trigger: ".project2",
+            start: "top 7%",
+            markers: true,
+            scrub: 1,
+            end: "+=140%",
+            ease: "power2.out",
+          }
+        })
+      }, []);
 
   return (
    <div className='relative'>
